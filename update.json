@@ -1,17 +1,17 @@
 {
-  "version": "1.4.17",
-  "published": "2026-12-20T14:35:18Z",
-  "notes": "The account menu in the top bar no longer repeats Settings; it's in the side bar.",
+  "version": "1.4.18",
+  "published": "2026-12-20T14:38:36Z",
+  "notes": "Check for updates at the bottom of Settings now shows its answer beside the button instead of a notice at the bottom of the screen.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "738acf981627312c68dca00f6a3bfe586f6bfbbb7d273b0d2b9b40429b3c5ee8",
-      "size": 11332423
+      "sha256": "1f294255d0290f8177bdd334865553f5aa64399a7f202faa16cf018549ad60e3",
+      "size": 11333271
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "b3396a32ecf556edd40eac50436467ae8f0fd5069b951d94b3200647ae999fa2",
-      "size": 35049984
+      "sha256": "caebbfb3f3776b2767e6c7bf3ff48d3a0b7bed41c15c2a67fe2392d3b2bdc27e",
+      "size": 35051520
     }
   }
 }
