@@ -2,6 +2,11 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.9 — 2026-12-20
+
+- Settings at the bottom of the side bar is now a red button.
+- The Light / System / Dark switch moved to the bottom of the workspace panel on the right, larger and with labels.
+
 ## 1.4.8 — 2026-12-20
 
 - Your profile and today's usage now share one pill in the top bar; each half still opens its own window.
