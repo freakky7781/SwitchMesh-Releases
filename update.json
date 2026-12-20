@@ -1,17 +1,17 @@
 {
-  "version": "1.4.9",
-  "published": "2026-12-20T14:01:37Z",
-  "notes": "Settings at the bottom of the side bar is now a red button. The Light / System / Dark switch moved to the bottom of the workspace panel on the right, larger and with labels.",
+  "version": "1.4.10",
+  "published": "2026-12-20T14:07:12Z",
+  "notes": "Update messages in Settings no longer show web addresses; they say plainly what went wrong.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "dc87b8e6f59f8e119e50af61fcbcadd392c735809525a700ff1b895c31980662",
-      "size": 11320136
+      "sha256": "a77b13ac5a9562d66a6705e70272535a99564f56452061885cdd3bbf292ec226",
+      "size": 11321132
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "38591922246ec9dd6f6e6453f37c424169453a31549965b08ad0f6eea78b0234",
-      "size": 35027456
+      "sha256": "4cb9c35b3ab0ae7a7fda2c9bc56a75806eeef6bc33b13c383cea57fac4c9c1a8",
+      "size": 35027968
     }
   }
 }

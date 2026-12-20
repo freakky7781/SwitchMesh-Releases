@@ -2,6 +2,10 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.10 — 2026-12-20
+
+- Update messages in Settings no longer show web addresses; they say plainly what went wrong.
+
 ## 1.4.9 — 2026-12-20
 
 - Settings at the bottom of the side bar is now a red button.
