@@ -2,6 +2,11 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.13 — 2026-12-20
+
+- Your profile, today's usage and the model gateway are now in one account button in the top bar; click it for a menu with each of them and Settings.
+- SwitchMesh now checks for updates every hour, and when you come back to the window after an hour away.
+
 ## 1.4.12 — 2026-12-20
 
 - The chosen theme (Light, System or Dark) is now filled completely, in red.

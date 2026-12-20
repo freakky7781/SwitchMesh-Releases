@@ -47,7 +47,7 @@ You can change them later in **System Settings → Privacy & Security**.
 
 ## Update
 
-SwitchMesh updates itself. It checks for a new version when it opens and every few hours. With **Settings → Desktop preferences → Install updates automatically** on (the default), the update downloads in the background and a banner offers **Relaunch to update**; with it off, the banner offers **Download update** first, then **Relaunch to update**. Every update is checked against the SwitchMesh release signature before it installs, and the app reopens on the new version and shows what changed. You can also use **Check for updates** in the same place. Updates wait while a task is running.
+SwitchMesh updates itself. It checks for a new version when it opens and every hour. With **Settings → Desktop preferences → Install updates automatically** on (the default), the update downloads in the background and a banner offers **Relaunch to update**; with it off, the banner offers **Download update** first, then **Relaunch to update**. Every update is checked against the SwitchMesh release signature before it installs, and the app reopens on the new version and shows what changed. You can also use **Check for updates** in the same place. Updates wait while a task is running.
 
 To update by hand instead, download the new `.dmg` and drag SwitchMesh into Applications again, replacing the old copy. Your chats, keys and settings in `~/.switchmesh` are always kept.
 
