@@ -1,0 +1,54 @@
+# Changelog
+
+What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
+
+## 1.4.8 — 2026-12-20
+
+- Your profile and today's usage now share one pill in the top bar; each half still opens its own window.
+
+## 1.4.7 — 2026-12-20
+
+- Scroll bars are hidden throughout the app; everything still scrolls with the trackpad, mouse wheel and keyboard.
+
+## 1.4.6 — 2026-12-20
+
+- Usage, the model gateway, the theme switch and your profile now sit in the top bar next to the view name; Settings is back at the bottom of the side bar, full width.
+
+## 1.4.5 — 2026-12-20
+
+- Cleaner side bar: Settings and the model gateway sit beside the logo, with your profile and today’s usage just below. The theme switch is in Settings → Appearance.
+- Collapse the conversation list with the arrow next to Conversations; it stays collapsed until you open it.
+
+## 1.4.4 — 2026-12-20
+
+- New setting: Install updates automatically (on by default). Updates download in the background and you choose when to Relaunch to update; with it off, you choose Download update first.
+- Add skill and Import plugin have clearer file and folder pickers, and you can drop a file on them.
+
+## 1.4.3 — 2026-12-20
+
+- People who update or reinstall go straight to What’s new; the welcome walkthrough plays only on a first install.
+
+## 1.4.2 — 2026-12-20
+
+- SwitchMesh now updates itself: it checks for new versions when it opens and offers Install and restart.
+- Fixed: What’s new now appears after the welcome tour finishes, instead of sometimes not at all.
+
+## 1.4.1 — 2026-12-20
+
+- After an update, Studio shows what changed in the new version once. Open it again any time from Settings → What’s new.
+
+## 1.4.0 — 2026-12-20
+
+- Free image generation with Cloudflare Workers AI: add an optional image key from the welcome screen or Settings → Your keys → Image generation.
+- Pictures drawn with code look much better, with a built-in art kit and two rounds of self-review.
+- If a chosen OpenRouter image model is blocked in your region, Studio uses the default image model instead and tells you.
+- Your prompt is kept when Studio asks you to pick a folder first.
+- Continue after an error now uses the model you just selected.
+- Remove a saved provider key with the new Remove key button.
+- Glide can control up to 50 apps (was 8).
+- Settings opens in a larger window, every page has a back button to Settings, and dropdowns and checkboxes are redesigned.
+- Settings are saved in your .switchmesh folder, so updates and reinstalls keep them.
+- Prevent idle sleep while tasks run now works on Windows too.
+- Refreshed Studio help with a new Images, documents and video section.
+- Removed Classic Studio and account sync, which the free app no longer uses.
+- Windows: a Microsoft Store package and clearer steps for the security warning.

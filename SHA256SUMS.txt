@@ -1,0 +1,4 @@
+a8070a44eaab4ed76c06a1b3eda44f222263c85489a54b733933de6974020679  macOS/SwitchMesh-macOS-Desktop.dmg
+b9cf9e7f9b6156b75abae41ea0556bd8c007d8210b6a1d3bbf6331809038b8c9  macOS/SwitchMesh-macOS-Desktop.zip
+6f787cc4970f92a9cd2312cb11e254d13c3e5b1e4f98a19cd681ba0f7bb229c8  Windows/SwitchMesh-Setup.exe
+9fe50f48c4f3775b4e06f3f496df563a447a60dd3090b89d568822f4c175b74b  Windows/SwitchMesh-Windows-Desktop.zip
