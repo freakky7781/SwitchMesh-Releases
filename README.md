@@ -2,7 +2,7 @@
 
 SwitchMesh is a desktop coding agent for macOS and Windows called **Studio**. It reads and changes your projects, runs commands, tests websites in a real browser, and can even operate other apps on your computer. You bring your own model keys, so you choose the models and pay the providers directly.
 
-Version 1.4.14. See [what changed in each version](CHANGELOG.md).
+Version 1.4.15. See [what changed in each version](CHANGELOG.md).
 
 ## Download
 

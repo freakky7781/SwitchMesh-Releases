@@ -2,6 +2,10 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.15 — 2026-12-20
+
+- The Update button is now red and octagonal, reads “Update to …” or “Relaunch to update”, and sits at the right end of the top bar next to the workspace panel.
+
 ## 1.4.14 — 2026-12-20
 
 - SwitchMesh now checks for updates every 5 minutes, and when you come back to the window.
