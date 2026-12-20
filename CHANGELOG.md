@@ -2,6 +2,10 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.21 — 2026-12-20
+
+- The welcome screen now plays for about ten seconds, so each start-up step is easy to follow.
+
 ## 1.4.20 — 2026-12-20
 
 - SwitchMesh opens on a welcome screen every time: it shows the local runtime starting, your providers, conversations and workspace loading, then fades into the app.
