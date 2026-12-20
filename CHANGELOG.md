@@ -2,6 +2,12 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.20 — 2026-12-20
+
+- SwitchMesh opens on a welcome screen every time: it shows the local runtime starting, your providers, conversations and workspace loading, then fades into the app.
+- After an update the welcome screen says which version you're now on, then shows What's new.
+- Relaunch to update now shows an Installing screen while the update installs and the app reopens.
+
 ## 1.4.19 — 2026-12-20
 
 - New versions show up right after they're published: the updater reads the latest release directly instead of a copy GitHub may have cached.

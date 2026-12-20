@@ -1,17 +1,17 @@
 {
-  "version": "1.4.19",
-  "published": "2026-12-20T14:41:14Z",
-  "notes": "New versions show up right after they're published: the updater reads the latest release directly instead of a copy GitHub may have cached.",
+  "version": "1.4.20",
+  "published": "2026-12-20T14:44:58Z",
+  "notes": "SwitchMesh opens on a welcome screen every time: it shows the local runtime starting, your providers, conversations and workspace loading, then fades into the app. After an update the welcome screen says which version you're now on, then shows What's new. Relaunch to update now shows an Installing screen while the update installs and the app reopens.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "07ba1139ad353666db4e6cdd8192fb18833e067ca77cc7c012a6946b9c3f6449",
-      "size": 11335382
+      "sha256": "dc37113fc082d99f281f9f1f57fdd09d3bdbf4c5ef2a8dc53f14cbaf3721df4f",
+      "size": 11337714
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "2548ec9260b8f79d8a411f6cf6ceba17d93cfaa1c1614dcd001f8e5fb0e46cea",
-      "size": 35058176
+      "sha256": "5c1186a96ec8f9942b2800c04c31ed63369adf4f3185afe7ea187d2fd90d0c5c",
+      "size": 35063296
     }
   }
 }
