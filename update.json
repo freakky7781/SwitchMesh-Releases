@@ -1,17 +1,17 @@
 {
-  "version": "1.4.18",
-  "published": "2026-12-20T14:38:36Z",
-  "notes": "Check for updates at the bottom of Settings now shows its answer beside the button instead of a notice at the bottom of the screen.",
+  "version": "1.4.19",
+  "published": "2026-12-20T14:41:14Z",
+  "notes": "New versions show up right after they're published: the updater reads the latest release directly instead of a copy GitHub may have cached.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "1f294255d0290f8177bdd334865553f5aa64399a7f202faa16cf018549ad60e3",
-      "size": 11333271
+      "sha256": "07ba1139ad353666db4e6cdd8192fb18833e067ca77cc7c012a6946b9c3f6449",
+      "size": 11335382
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "caebbfb3f3776b2767e6c7bf3ff48d3a0b7bed41c15c2a67fe2392d3b2bdc27e",
-      "size": 35051520
+      "sha256": "2548ec9260b8f79d8a411f6cf6ceba17d93cfaa1c1614dcd001f8e5fb0e46cea",
+      "size": 35058176
     }
   }
 }

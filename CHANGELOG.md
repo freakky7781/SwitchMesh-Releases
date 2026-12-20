@@ -2,6 +2,10 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.19 — 2026-12-20
+
+- New versions show up right after they're published: the updater reads the latest release directly instead of a copy GitHub may have cached.
+
 ## 1.4.18 — 2026-12-20
 
 - Check for updates at the bottom of Settings now shows its answer beside the button instead of a notice at the bottom of the screen.
