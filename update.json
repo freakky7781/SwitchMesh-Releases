@@ -1,17 +1,17 @@
 {
-  "version": "1.4.10",
-  "published": "2026-12-20T14:07:12Z",
-  "notes": "Update messages in Settings no longer show web addresses; they say plainly what went wrong.",
+  "version": "1.4.11",
+  "published": "2026-12-20T14:10:02Z",
+  "notes": "When a new version is out, SwitchMesh shows it in a window once, when you're not busy. Choose Later and an Update button stays in the top bar, with a dot on Settings, until you update. The profile and usage pill in the top bar is smaller.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "a77b13ac5a9562d66a6705e70272535a99564f56452061885cdd3bbf292ec226",
-      "size": 11321132
+      "sha256": "cd514157cd1c95abb67e982fddfbfa53ef00112fd79d42529208158cbcc7c452",
+      "size": 11323960
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "4cb9c35b3ab0ae7a7fda2c9bc56a75806eeef6bc33b13c383cea57fac4c9c1a8",
-      "size": 35027968
+      "sha256": "73ca4c4448b4d33370cae7828bc5d1bc1e43e7855c045eb56a4a9585bf5c4d31",
+      "size": 35033088
     }
   }
 }

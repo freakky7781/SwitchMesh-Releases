@@ -2,6 +2,11 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.11 — 2026-12-20
+
+- When a new version is out, SwitchMesh shows it in a window once, when you're not busy. Choose Later and an Update button stays in the top bar, with a dot on Settings, until you update.
+- The profile and usage pill in the top bar is smaller.
+
 ## 1.4.10 — 2026-12-20
 
 - Update messages in Settings no longer show web addresses; they say plainly what went wrong.
