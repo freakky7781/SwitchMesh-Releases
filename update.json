@@ -1,17 +1,17 @@
 {
-  "version": "1.4.16",
-  "published": "2026-12-20T14:29:12Z",
-  "notes": "Check for updates in Desktop preferences now shows “Checking for updates…”, then either “You’re on the latest version” or the new version with its Download button, right in place.",
+  "version": "1.4.17",
+  "published": "2026-12-20T14:35:18Z",
+  "notes": "The account menu in the top bar no longer repeats Settings; it's in the side bar.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "482782195066b4f391b4501a99a08073ce6a6a43cd49d6f84cf8db1b21a268d0",
-      "size": 11332459
+      "sha256": "738acf981627312c68dca00f6a3bfe586f6bfbbb7d273b0d2b9b40429b3c5ee8",
+      "size": 11332423
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "07fc6c494dbcbf81fcbc79f20bdaa7b1071eb0d3db80dd4eb482143890ea2020",
-      "size": 35050496
+      "sha256": "b3396a32ecf556edd40eac50436467ae8f0fd5069b951d94b3200647ae999fa2",
+      "size": 35049984
     }
   }
 }

@@ -2,6 +2,10 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.17 — 2026-12-20
+
+- The account menu in the top bar no longer repeats Settings; it's in the side bar.
+
 ## 1.4.16 — 2026-12-20
 
 - Check for updates in Desktop preferences now shows “Checking for updates…”, then either “You’re on the latest version” or the new version with its Download button, right in place.
