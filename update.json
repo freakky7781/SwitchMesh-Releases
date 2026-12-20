@@ -1,17 +1,17 @@
 {
-  "version": "1.4.11",
-  "published": "2026-12-20T14:10:02Z",
-  "notes": "When a new version is out, SwitchMesh shows it in a window once, when you're not busy. Choose Later and an Update button stays in the top bar, with a dot on Settings, until you update. The profile and usage pill in the top bar is smaller.",
+  "version": "1.4.12",
+  "published": "2026-12-20T14:13:56Z",
+  "notes": "The chosen theme (Light, System or Dark) is now filled completely, in red.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "cd514157cd1c95abb67e982fddfbfa53ef00112fd79d42529208158cbcc7c452",
-      "size": 11323960
+      "sha256": "5158cc78ecffc3f12c8335c65178cf934e4901f0c9bc8255c085028f1d849ceb",
+      "size": 11324662
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "73ca4c4448b4d33370cae7828bc5d1bc1e43e7855c045eb56a4a9585bf5c4d31",
-      "size": 35033088
+      "sha256": "2ba23587c656207c54510179a01ad6bbccfb2e596f877d490c7c117eedba3d1e",
+      "size": 35034112
     }
   }
 }
