@@ -1,17 +1,17 @@
 {
-  "version": "1.4.22",
-  "published": "2026-12-20T14:57:07Z",
-  "notes": "No internet? SwitchMesh now shows a clear “You’re offline” window that explains what still works and keeps checking; an Offline badge stays in the top bar. When the connection returns, it shows “You’re back online” and carries on.",
+  "version": "1.4.23",
+  "published": "2026-12-20T14:58:53Z",
+  "notes": "Every launch and every update now opens on the “Welcome to SwitchMesh Studio · Getting your workspace ready” page from the tour, for about ten seconds, with its status line following the real start-up steps. The welcome page waits until the window is on screen, so it also plays when SwitchMesh reopens behind other windows after an update.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "2f05001d9f96aacf91858d16fbedbb28b59f2526aaae7573d72c2dc18fd693de",
-      "size": 11344190
+      "sha256": "127fefd8808f9d2a6fa22a620f5b08389422404feda1aa819349f7425a84f731",
+      "size": 11346408
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "4d1eab03b37d062c0f5752b78fe5abe39bb5e4fdafb1d65a804a2be158c8ab0d",
-      "size": 35076096
+      "sha256": "82831d2e6c850e2a7e393e054ea1e92b59cdedc667b88766715dc9d3e4939161",
+      "size": 35080704
     }
   }
 }

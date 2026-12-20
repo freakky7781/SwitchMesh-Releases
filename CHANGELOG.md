@@ -2,6 +2,11 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.23 — 2026-12-20
+
+- Every launch and every update now opens on the “Welcome to SwitchMesh Studio · Getting your workspace ready” page from the tour, for about ten seconds, with its status line following the real start-up steps.
+- The welcome page waits until the window is on screen, so it also plays when SwitchMesh reopens behind other windows after an update.
+
 ## 1.4.22 — 2026-12-20
 
 - No internet? SwitchMesh now shows a clear “You’re offline” window that explains what still works and keeps checking; an Offline badge stays in the top bar.
