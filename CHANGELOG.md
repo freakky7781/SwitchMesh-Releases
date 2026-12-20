@@ -2,6 +2,12 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.14 — 2026-12-20
+
+- SwitchMesh now checks for updates every 5 minutes, and when you come back to the window.
+- The update window is roomier and shows your version and the new one side by side.
+- Settings shows the SwitchMesh version at the bottom, with What's new and Check for updates.
+
 ## 1.4.13 — 2026-12-20
 
 - Your profile, today's usage and the model gateway are now in one account button in the top bar; click it for a menu with each of them and Settings.

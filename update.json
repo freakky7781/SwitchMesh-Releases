@@ -1,17 +1,17 @@
 {
-  "version": "1.4.13",
-  "published": "2026-12-20T14:18:14Z",
-  "notes": "Your profile, today's usage and the model gateway are now in one account button in the top bar; click it for a menu with each of them and Settings. SwitchMesh now checks for updates every hour, and when you come back to the window after an hour away.",
+  "version": "1.4.14",
+  "published": "2026-12-20T14:24:41Z",
+  "notes": "SwitchMesh now checks for updates every 5 minutes, and when you come back to the window. The update window is roomier and shows your version and the new one side by side. Settings shows the SwitchMesh version at the bottom, with What's new and Check for updates.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "9d1e2a29501bdf04d5fb5202fe57ca95c75c39b8436244ff90480602a7b62633",
-      "size": 11327998
+      "sha256": "ec5685e0d050abafb8f37310aff18019e349240b4834b11465fd56d202d1279e",
+      "size": 11329273
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "758f97eaaf7f65b7d244834c12b5d1e3eb79610edc7fd735d3a0429d474770d3",
-      "size": 35042304
+      "sha256": "0fbe050ab0f83e9b1caabd9d15782e762c7e62aee4aa69ee1a5b58689e09d23c",
+      "size": 35045376
     }
   }
 }
