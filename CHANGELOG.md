@@ -2,6 +2,11 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.22 — 2026-12-20
+
+- No internet? SwitchMesh now shows a clear “You’re offline” window that explains what still works and keeps checking; an Offline badge stays in the top bar.
+- When the connection returns, it shows “You’re back online” and carries on.
+
 ## 1.4.21 — 2026-12-20
 
 - The welcome screen now plays for about ten seconds, so each start-up step is easy to follow.

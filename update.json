@@ -1,17 +1,17 @@
 {
-  "version": "1.4.21",
-  "published": "2026-12-20T14:51:34Z",
-  "notes": "The welcome screen now plays for about ten seconds, so each start-up step is easy to follow.",
+  "version": "1.4.22",
+  "published": "2026-12-20T14:57:07Z",
+  "notes": "No internet? SwitchMesh now shows a clear “You’re offline” window that explains what still works and keeps checking; an Offline badge stays in the top bar. When the connection returns, it shows “You’re back online” and carries on.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "ec8aaa6b2a6dbc1fdc7b79ad4598043a4bf586c5a838243d266bd065a741009b",
-      "size": 11337794
+      "sha256": "2f05001d9f96aacf91858d16fbedbb28b59f2526aaae7573d72c2dc18fd693de",
+      "size": 11344190
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "19c331bdf1ce43150b684b4d611b324ae49a5346ffb9e996083d97fbdf858919",
-      "size": 35063296
+      "sha256": "4d1eab03b37d062c0f5752b78fe5abe39bb5e4fdafb1d65a804a2be158c8ab0d",
+      "size": 35076096
     }
   }
 }
