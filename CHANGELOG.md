@@ -2,6 +2,10 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.24 — 2026-12-21
+
+- Fixed SwitchMesh getting stuck on “Starting SwitchMesh Studio…” after the app crashed: the background runtime now stops when the app closes, and a new launch clears out one left behind.
+
 ## 1.4.23 — 2026-12-20
 
 - Every launch and every update now opens on the “Welcome to SwitchMesh Studio · Getting your workspace ready” page from the tour, for about ten seconds, with its status line following the real start-up steps.

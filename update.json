@@ -1,17 +1,17 @@
 {
-  "version": "1.4.23",
-  "published": "2026-12-20T14:58:53Z",
-  "notes": "Every launch and every update now opens on the “Welcome to SwitchMesh Studio · Getting your workspace ready” page from the tour, for about ten seconds, with its status line following the real start-up steps. The welcome page waits until the window is on screen, so it also plays when SwitchMesh reopens behind other windows after an update.",
+  "version": "1.4.24",
+  "published": "2026-12-21T02:53:30Z",
+  "notes": "Fixed SwitchMesh getting stuck on “Starting SwitchMesh Studio…” after the app crashed: the background runtime now stops when the app closes, and a new launch clears out one left behind.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "127fefd8808f9d2a6fa22a620f5b08389422404feda1aa819349f7425a84f731",
-      "size": 11346408
+      "sha256": "2c87abca6998d1ef31524b2231cf6c603916b644a8520f557136a7cd1d4b6ca6",
+      "size": 11350172
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "82831d2e6c850e2a7e393e054ea1e92b59cdedc667b88766715dc9d3e4939161",
-      "size": 35080704
+      "sha256": "031d1391cfdeb2af4f316d589f454cc044f65d4e63fc08a47939854da8984d0b",
+      "size": 35081216
     }
   }
 }
