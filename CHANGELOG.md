@@ -2,6 +2,10 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.25 — 2026-12-21
+
+- On the Mac, when the agent opens its Browser as a tab, Studio's top bar now sits below the tab bar instead of being hidden under it.
+
 ## 1.4.24 — 2026-12-21
 
 - Fixed SwitchMesh getting stuck on “Starting SwitchMesh Studio…” after the app crashed: the background runtime now stops when the app closes, and a new launch clears out one left behind.

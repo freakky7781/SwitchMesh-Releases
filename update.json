@@ -1,17 +1,17 @@
 {
-  "version": "1.4.24",
-  "published": "2026-12-21T02:53:30Z",
-  "notes": "Fixed SwitchMesh getting stuck on “Starting SwitchMesh Studio…” after the app crashed: the background runtime now stops when the app closes, and a new launch clears out one left behind.",
+  "version": "1.4.25",
+  "published": "2026-12-21T03:03:52Z",
+  "notes": "On the Mac, when the agent opens its Browser as a tab, Studio's top bar now sits below the tab bar instead of being hidden under it.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "2c87abca6998d1ef31524b2231cf6c603916b644a8520f557136a7cd1d4b6ca6",
-      "size": 11350172
+      "sha256": "58cf4b5215e8868687280bd6418f2eabd2b9f21e29f532e47fcad2f535ed6e53",
+      "size": 11351149
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "031d1391cfdeb2af4f316d589f454cc044f65d4e63fc08a47939854da8984d0b",
-      "size": 35081216
+      "sha256": "4aee8a28f67a83e24695ee837b43385e3b2d5c76dae7f388c72ae016645b12a4",
+      "size": 35081728
     }
   }
 }
