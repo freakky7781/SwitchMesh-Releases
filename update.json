@@ -1,17 +1,17 @@
 {
-  "version": "1.4.30",
-  "published": "2026-12-21T07:50:10Z",
-  "notes": "Open files in any editor installed on your computer (VS Code, Cursor, Windsurf, Zed, Sublime Text, JetBrains IDEs, Xcode and more), in your system's default app, or in any app you choose in Desktop preferences. Dropdowns in Settings and dialogs now open a menu in SwitchMesh's own style, with headings, a tick on the current choice and full keyboard support. Workspace companion is now called Fox companion, with a note on what it does.",
+  "version": "1.4.31",
+  "published": "2026-12-21T08:34:41Z",
+  "notes": "Fixes the screen that loaded without icons, the chat box or the logo after updating to 1.4.30.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "7b1a1a3907b097374eef8c8d88792d39e2b9cd79a148f3db34563499249a0a1b",
-      "size": 24668026
+      "sha256": "0c10ae461f782ddd8501ee278c504a9e4c307c3a2f4365511ac589e3d7eaaf3c",
+      "size": 24668008
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "7f6279443c18392026741790d525292984288313b640fc73a37879868b8b99cd",
-      "size": 58460160
+      "sha256": "511c3c9879ed3242421578670e7d5a6e759d97187244d4c22cd1032cc977780b",
+      "size": 58459648
     }
   }
 }

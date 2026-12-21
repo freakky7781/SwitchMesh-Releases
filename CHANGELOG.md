@@ -2,6 +2,10 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.31 — 2026-12-21
+
+- Fixes the screen that loaded without icons, the chat box or the logo after updating to 1.4.30.
+
 ## 1.4.30 — 2026-12-21
 
 - Open files in any editor installed on your computer (VS Code, Cursor, Windsurf, Zed, Sublime Text, JetBrains IDEs, Xcode and more), in your system's default app, or in any app you choose in Desktop preferences.

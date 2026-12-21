@@ -9,7 +9,7 @@ An open-provider alternative to Cursor, Claude Code and OpenAI Operator, for mac
 
 [**Download for macOS**](macOS/SwitchMesh-macOS-Desktop.dmg) · [**Download for Windows**](Windows/SwitchMesh-Setup.exe) · [What's new](CHANGELOG.md)
 
-![Version](https://img.shields.io/badge/version-1.4.30-e23b4e) ![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Windows-555) ![Price](https://img.shields.io/badge/price-free-2ea44f) ![No account](https://img.shields.io/badge/account-not%20needed-2ea44f)
+![Version](https://img.shields.io/badge/version-1.4.31-e23b4e) ![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Windows-555) ![Price](https://img.shields.io/badge/price-free-2ea44f) ![No account](https://img.shields.io/badge/account-not%20needed-2ea44f)
 
 <img src="assets/demo.gif" width="860" alt="SwitchMesh Studio tour: testing a site in a browser, Glide desktop control, parallel agents, checkpoints and your own keys">
 
@@ -31,7 +31,7 @@ An open-provider alternative to Cursor, Claude Code and OpenAI Operator, for mac
 | **macOS** (Apple silicon, macOS 12+) | [SwitchMesh-macOS-Desktop.dmg](macOS/SwitchMesh-macOS-Desktop.dmg) | [macOS guide](macOS/installation.md) |
 | **Windows** (10 or 11, x64) | [SwitchMesh-Setup.exe](Windows/SwitchMesh-Setup.exe) · [portable zip](Windows/SwitchMesh-Windows-Desktop.zip) | [Windows guide](Windows/installation.md) |
 
-Version 1.4.30. The install guide for your platform covers the first launch and how to check your download against [SHA256SUMS.txt](SHA256SUMS.txt).
+Version 1.4.31. The install guide for your platform covers the first launch and how to check your download against [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Updates
 
