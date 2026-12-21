@@ -1,17 +1,17 @@
 {
-  "version": "1.4.27",
-  "published": "2026-12-21T03:34:07Z",
-  "notes": "Choose a model now opens on your providers; pick one to see just its models, or type to search them all. New chats keep the model you last picked instead of going back to the default. Red confirm buttons, like Enable Full Access, are readable in dark mode.",
+  "version": "1.4.28",
+  "published": "2026-12-21T03:56:31Z",
+  "notes": "Each custom endpoint you add now shows as its own provider under the name you gave it, where you can change its URL or key, choose its models, or remove it.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "c8b12f43bd079347105ee8dd55b64f4db6cc0a347a46d8a1dbf9977b40205a98",
-      "size": 11353779
+      "sha256": "dda0cdd6f5366c0e206efdd069843ea68d92513d27d42362e74ce0ac3027703f",
+      "size": 11354485
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "d57df38baa9f4211224f8bf29038207ca71dfa8d35f5cfc8b3fceb94cfd70308",
-      "size": 35088384
+      "sha256": "d31e9827a867e79f204c05641a92da46b52424d5920218abc986034717ef3cc0",
+      "size": 35091456
     }
   }
 }

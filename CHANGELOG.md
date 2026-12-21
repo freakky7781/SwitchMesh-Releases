@@ -2,6 +2,10 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.28 — 2026-12-21
+
+- Each custom endpoint you add now shows as its own provider under the name you gave it, where you can change its URL or key, choose its models, or remove it.
+
 ## 1.4.27 — 2026-12-21
 
 - Choose a model now opens on your providers; pick one to see just its models, or type to search them all.
