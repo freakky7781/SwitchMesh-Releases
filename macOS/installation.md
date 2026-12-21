@@ -12,9 +12,19 @@ This build runs on Apple silicon only. Intel Macs are not supported yet.
 2. Drag **SwitchMesh** from the disk image window into your **Applications** folder (open a Finder window and choose **Applications** in the sidebar).
 3. Eject the disk image.
 
+### Check your download (optional)
+
+To make sure the file is the one published here, open Terminal and run:
+
+```bash
+shasum -a 256 ~/Downloads/SwitchMesh-macOS-Desktop.dmg
+```
+
+Compare the result with the line for `macOS/SwitchMesh-macOS-Desktop.dmg` in [SHA256SUMS.txt](../SHA256SUMS.txt). If they differ, delete the file and download it again from this page; don't open it.
+
 ## First launch
 
-SwitchMesh is not yet notarized by Apple, so macOS blocks it the first time you open it.
+SwitchMesh is not yet notarized by Apple, so macOS blocks it the first time you open it. This is because the app isn't signed with an Apple developer certificate yet; it doesn't mean macOS found anything harmful in it.
 
 1. Open **SwitchMesh** from Applications. macOS says it cannot verify the app. Click **Done** (or **Cancel**).
 2. Open **System Settings → Privacy & Security**, scroll down to the message about SwitchMesh, and click **Open Anyway**.

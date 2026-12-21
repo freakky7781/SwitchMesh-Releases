@@ -2,6 +2,12 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.30 — 2026-12-21
+
+- Open files in any editor installed on your computer (VS Code, Cursor, Windsurf, Zed, Sublime Text, JetBrains IDEs, Xcode and more), in your system's default app, or in any app you choose in Desktop preferences.
+- Dropdowns in Settings and dialogs now open a menu in SwitchMesh's own style, with headings, a tick on the current choice and full keyboard support.
+- Workspace companion is now called Fox companion, with a note on what it does.
+
 ## 1.4.29 — 2026-12-21
 
 - Run a downloaded model file (.gguf) on your own computer: add it in Model gateway → Model files, or from Choose a model. SwitchMesh includes the engine, so no other app is needed.

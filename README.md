@@ -1,8 +1,28 @@
+<div align="center">
+
+<img src="assets/icon.png" width="96" alt="SwitchMesh icon">
+
 # SwitchMesh
 
-SwitchMesh is a desktop coding agent for macOS and Windows called **Studio**. It reads and changes your projects, runs commands, tests websites in a real browser, and can even operate other apps on your computer. You bring your own model keys, so you choose the models and pay the providers directly.
+**A free desktop AI coding agent that runs on the models you choose.**<br>
+An open-provider alternative to Cursor, Claude Code and OpenAI Operator, for macOS and Windows.
 
-Version 1.4.29. See [what changed in each version](CHANGELOG.md).
+[**Download for macOS**](macOS/SwitchMesh-macOS-Desktop.dmg) · [**Download for Windows**](Windows/SwitchMesh-Setup.exe) · [What's new](CHANGELOG.md)
+
+![Version](https://img.shields.io/badge/version-1.4.30-e23b4e) ![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Windows-555) ![Price](https://img.shields.io/badge/price-free-2ea44f) ![No account](https://img.shields.io/badge/account-not%20needed-2ea44f)
+
+<img src="assets/demo.gif" width="860" alt="SwitchMesh Studio tour: testing a site in a browser, Glide desktop control, parallel agents, checkpoints and your own keys">
+
+</div>
+
+## Why SwitchMesh
+
+- **Bring your own key, use free tiers.** 18 providers, including Groq, NVIDIA, Google Gemini, OpenRouter, Cerebras, Mistral and SambaNova, which all have free tiers. No subscription, no account.
+- **Local-first.** Run models on your own machine with Ollama, LM Studio, or a downloaded `.gguf` model file. Your keys and chats stay on your computer.
+- **Tests in a real browser.** The agent opens your site beside the chat, clicks through it, and reports what worked.
+- **Glide desktop control.** The agent can look at, click and type in other apps on your computer, one app at a time and with your approval.
+- **Parallel agents.** Run reviews and implementations side by side in separate Git worktrees.
+- **MCP, plugins and skills.** Connect MCP servers from the public registry, and import Claude and Codex plugin folders.
 
 ## Download
 
@@ -11,7 +31,7 @@ Version 1.4.29. See [what changed in each version](CHANGELOG.md).
 | **macOS** (Apple silicon, macOS 12+) | [SwitchMesh-macOS-Desktop.dmg](macOS/SwitchMesh-macOS-Desktop.dmg) | [macOS guide](macOS/installation.md) |
 | **Windows** (10 or 11, x64) | [SwitchMesh-Setup.exe](Windows/SwitchMesh-Setup.exe) · [portable zip](Windows/SwitchMesh-Windows-Desktop.zip) | [Windows guide](Windows/installation.md) |
 
-These builds aren't signed by Apple or Microsoft yet, so the first launch shows a security warning (on Windows: **"Windows protected your PC"** → **More info** → **Run anyway**). Each guide explains why, how to check your download against its checksum first, and how to get past it ([Windows](Windows/installation.md#windows-says-the-app-isnt-safe)). You can compare a download with its checksum in [SHA256SUMS.txt](SHA256SUMS.txt).
+Version 1.4.30. The install guide for your platform covers the first launch and how to check your download against [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Updates
 
@@ -28,7 +48,7 @@ Installed copies update themselves: SwitchMesh checks this repository when it op
 ### Bring your own keys
 
 - **18 providers**: Groq, NVIDIA, OpenRouter, Google Gemini, Cerebras, Mistral, SambaNova, OpenAI, Anthropic, DeepSeek, xAI, Together AI, Fireworks AI, DeepInfra, Moonshot (Kimi), Z.ai (GLM), Alibaba Qwen and Hyperbolic.
-- **Local models** through Ollama and LM Studio, running entirely on your machine.
+- **Local models** through Ollama and LM Studio, or a downloaded `.gguf` model file that SwitchMesh runs itself, entirely on your machine.
 - **Choose models per key**, and switch model or reasoning effort for any task. Studio detects which effort levels each model supports.
 - **Your keys stay on your device.** A separate gateway process holds them, so commands the agent runs never see them.
 - **Usage and cost per task**: tokens, model calls and an estimated cost under every run.

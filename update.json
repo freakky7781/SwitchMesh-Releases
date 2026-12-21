@@ -1,17 +1,17 @@
 {
-  "version": "1.4.29",
-  "published": "2026-12-21T04:31:21Z",
-  "notes": "Run a downloaded model file (.gguf) on your own computer: add it in Model gateway → Model files, or from Choose a model. SwitchMesh includes the engine, so no other app is needed. A model on your computer loads with its first message and unloads after 15 quiet minutes or when SwitchMesh quits, to free memory. SwitchMesh warns when a file is probably too big for this computer's memory. Models on your computer (model files, Ollama, LM Studio) always show a cost of $0.",
+  "version": "1.4.30",
+  "published": "2026-12-21T07:50:10Z",
+  "notes": "Open files in any editor installed on your computer (VS Code, Cursor, Windsurf, Zed, Sublime Text, JetBrains IDEs, Xcode and more), in your system's default app, or in any app you choose in Desktop preferences. Dropdowns in Settings and dialogs now open a menu in SwitchMesh's own style, with headings, a tick on the current choice and full keyboard support. Workspace companion is now called Fox companion, with a note on what it does.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "90a3690e8747f98e091fd0f3d315a28b42a7ca77482444e7a9eadfb2250de5f2",
-      "size": 24653693
+      "sha256": "7b1a1a3907b097374eef8c8d88792d39e2b9cd79a148f3db34563499249a0a1b",
+      "size": 24668026
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "e51736a2d334a8d525fe4308dcd24eb9dcd2dc0aa4080f2d13bffdc76af21882",
-      "size": 58418176
+      "sha256": "7f6279443c18392026741790d525292984288313b640fc73a37879868b8b99cd",
+      "size": 58460160
     }
   }
 }
