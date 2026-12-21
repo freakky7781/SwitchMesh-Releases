@@ -1,17 +1,17 @@
 {
-  "version": "1.4.28",
-  "published": "2026-12-21T03:56:31Z",
-  "notes": "Each custom endpoint you add now shows as its own provider under the name you gave it, where you can change its URL or key, choose its models, or remove it.",
+  "version": "1.4.29",
+  "published": "2026-12-21T04:31:21Z",
+  "notes": "Run a downloaded model file (.gguf) on your own computer: add it in Model gateway → Model files, or from Choose a model. SwitchMesh includes the engine, so no other app is needed. A model on your computer loads with its first message and unloads after 15 quiet minutes or when SwitchMesh quits, to free memory. SwitchMesh warns when a file is probably too big for this computer's memory. Models on your computer (model files, Ollama, LM Studio) always show a cost of $0.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "dda0cdd6f5366c0e206efdd069843ea68d92513d27d42362e74ce0ac3027703f",
-      "size": 11354485
+      "sha256": "90a3690e8747f98e091fd0f3d315a28b42a7ca77482444e7a9eadfb2250de5f2",
+      "size": 24653693
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "d31e9827a867e79f204c05641a92da46b52424d5920218abc986034717ef3cc0",
-      "size": 35091456
+      "sha256": "e51736a2d334a8d525fe4308dcd24eb9dcd2dc0aa4080f2d13bffdc76af21882",
+      "size": 58418176
     }
   }
 }

@@ -2,6 +2,12 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.29 — 2026-12-21
+
+- Run a downloaded model file (.gguf) on your own computer: add it in Model gateway → Model files, or from Choose a model. SwitchMesh includes the engine, so no other app is needed.
+- A model on your computer loads with its first message and unloads after 15 quiet minutes or when SwitchMesh quits, to free memory. SwitchMesh warns when a file is probably too big for this computer's memory.
+- Models on your computer (model files, Ollama, LM Studio) always show a cost of $0.
+
 ## 1.4.28 — 2026-12-21
 
 - Each custom endpoint you add now shows as its own provider under the name you gave it, where you can change its URL or key, choose its models, or remove it.
