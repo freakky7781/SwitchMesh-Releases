@@ -1,17 +1,17 @@
 {
-  "version": "1.4.25",
-  "published": "2026-12-21T03:03:52Z",
-  "notes": "On the Mac, when the agent opens its Browser as a tab, Studio's top bar now sits below the tab bar instead of being hidden under it.",
+  "version": "1.4.26",
+  "published": "2026-12-21T03:09:29Z",
+  "notes": "Browser tasks accept a plain site name like example.com or localhost:3000; SwitchMesh adds https:// (or http:// for this computer) for you.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "58cf4b5215e8868687280bd6418f2eabd2b9f21e29f532e47fcad2f535ed6e53",
-      "size": 11351149
+      "sha256": "7e3e51c4a0cf8a7a6688b88650a3c79fc74929dd1e7aa96b4b2976a98f59d0bf",
+      "size": 11351476
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "4aee8a28f67a83e24695ee837b43385e3b2d5c76dae7f388c72ae016645b12a4",
-      "size": 35081728
+      "sha256": "a088ba134fd237f3d9b2e04127eb59a929a2232a59b2efd7a3a5f4f0e3332ffc",
+      "size": 35083264
     }
   }
 }

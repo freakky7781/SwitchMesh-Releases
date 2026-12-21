@@ -2,6 +2,10 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.26 — 2026-12-21
+
+- Browser tasks accept a plain site name like example.com or localhost:3000; SwitchMesh adds https:// (or http:// for this computer) for you.
+
 ## 1.4.25 — 2026-12-21
 
 - On the Mac, when the agent opens its Browser as a tab, Studio's top bar now sits below the tab bar instead of being hidden under it.
