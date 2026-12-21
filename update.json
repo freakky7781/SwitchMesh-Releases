@@ -1,17 +1,17 @@
 {
-  "version": "1.4.26",
-  "published": "2026-12-21T03:09:29Z",
-  "notes": "Browser tasks accept a plain site name like example.com or localhost:3000; SwitchMesh adds https:// (or http:// for this computer) for you.",
+  "version": "1.4.27",
+  "published": "2026-12-21T03:34:07Z",
+  "notes": "Choose a model now opens on your providers; pick one to see just its models, or type to search them all. New chats keep the model you last picked instead of going back to the default. Red confirm buttons, like Enable Full Access, are readable in dark mode.",
   "platforms": {
     "darwin-arm64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/macOS/SwitchMesh-macOS-Desktop.zip",
-      "sha256": "7e3e51c4a0cf8a7a6688b88650a3c79fc74929dd1e7aa96b4b2976a98f59d0bf",
-      "size": 11351476
+      "sha256": "c8b12f43bd079347105ee8dd55b64f4db6cc0a347a46d8a1dbf9977b40205a98",
+      "size": 11353779
     },
     "windows-amd64": {
       "url": "https://raw.githubusercontent.com/freakky7781/SwitchMesh-Releases/main/Windows/SwitchMesh-Setup.exe",
-      "sha256": "a088ba134fd237f3d9b2e04127eb59a929a2232a59b2efd7a3a5f4f0e3332ffc",
-      "size": 35083264
+      "sha256": "d57df38baa9f4211224f8bf29038207ca71dfa8d35f5cfc8b3fceb94cfd70308",
+      "size": 35088384
     }
   }
 }

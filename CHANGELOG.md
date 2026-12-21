@@ -2,6 +2,12 @@
 
 What changed in each SwitchMesh release. Small fixes raise the last number (1.4.0 → 1.4.1); bigger changes raise the middle one (1.4.1 → 1.5.0).
 
+## 1.4.27 — 2026-12-21
+
+- Choose a model now opens on your providers; pick one to see just its models, or type to search them all.
+- New chats keep the model you last picked instead of going back to the default.
+- Red confirm buttons, like Enable Full Access, are readable in dark mode.
+
 ## 1.4.26 — 2026-12-21
 
 - Browser tasks accept a plain site name like example.com or localhost:3000; SwitchMesh adds https:// (or http:// for this computer) for you.
